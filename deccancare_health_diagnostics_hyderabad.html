@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeccanCare Health &amp; Diagnostics | Clinics, Dentists &amp; Labs in Hyderabad</title>
+  <meta name="description" content="Trusted multi-specialty outpatient clinics, advanced dental care, and NABL-accredited diagnostic labs across Banjara Hills, Gachibowli, Jubilee Hills, Kondapur, Kukatpally & Secunderabad." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind Custom Design Tokens -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            'page-blue': '#F0F7FF',
+            'med-blue': '#0066CC',
+            'med-blue-dark': '#004FA3',
+            'med-blue-soft': '#E6F0FA',
+            'care-teal': '#0D9488',
+            'care-teal-dark': '#0F766E',
+            'care-teal-soft': '#CCFBF1',
+          },
+          boxShadow: {
+            'soft-card': '0 10px 30px -5px rgba(0, 82, 204, 0.06), 0 4px 12px -2px rgba(0, 82, 204, 0.03)',
+            'soft-hover': '0 20px 35px -8px rgba(0, 82, 204, 0.12), 0 8px 16px -4px rgba(0, 82, 204, 0.06)',
+            'teal-glow': '0 8px 20px -4px rgba(13, 148, 136, 0.35)',
+            'blue-glow': '0 8px 20px -4px rgba(0, 102, 204, 0.28)',
+          },
+          borderRadius: {
+            'card': '16px',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F0F7FF;
+      color: #0F172A;
+      font-family: 'Inter', sans-serif;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Smooth Card Hover Elevation */
+    .clinical-card {
+      background-color: #FFFFFF;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px -5px rgba(0, 82, 204, 0.06), 0 4px 12px -2px rgba(0, 82, 204, 0.03);
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .clinical-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 35px -8px rgba(0, 82, 204, 0.12), 0 8px 16px -4px rgba(0, 82, 204, 0.06);
+    }
+
+    /* Button Micro-interactions */
+    .btn-teal {
+      background-color: #0D9488;
+      color: #FFFFFF;
+      transition: all 0.2s ease;
+    }
+    .btn-teal:hover {
+      background-color: #0F766E;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px -4px rgba(13, 148, 136, 0.35);
+    }
+
+    .btn-blue {
+      background-color: #0066CC;
+      color: #FFFFFF;
+      transition: all 0.2s ease;
+    }
+    .btn-blue:hover {
+      background-color: #004FA3;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px -4px rgba(0, 102, 204, 0.28);
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F0F7FF;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-med-blue selection:text-white">
+
+  <!-- Top Utility Info Strip -->
+  <div class="bg-white border-b border-blue-100 text-xs text-slate-600 hidden md:block">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between">
+      <div class="flex items-center space-x-6">
+        <span class="inline-flex items-center gap-1.5 font-medium text-slate-700">
+          <i data-lucide="shield-check" class="w-4 h-4 text-med-blue"></i>
+          NABL &amp; ISO 9001:2015 Certified Labs
+        </span>
+        <span class="inline-flex items-center gap-1.5">
+          <i data-lucide="clock" class="w-3.5 h-3.5 text-care-teal"></i>
+          Open Daily: 7:00 AM – 10:00 PM
+        </span>
+      </div>
+      <div class="flex items-center space-x-6">
+        <span class="inline-flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-med-blue"></i>
+          6 Centers Across Hyderabad
+        </span>
+        <a href="tel:+914023456789" class="inline-flex items-center gap-1.5 font-semibold text-med-blue hover:text-med-blue-dark transition">
+          <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+          +91 40 2345 6789
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. STICKY WHITE NAVBAR -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-blue-100/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Blue Healthcare Logo -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-2xl bg-med-blue flex items-center justify-center text-white shadow-blue-glow group-hover:scale-105 transition-transform">
+            <!-- Custom Medical Cross + Pulse SVG -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v18M3 12h18" opacity="0.35"/>
+              <path d="M3 12h4l2.5-5 4 10 2.5-5H21"/>
+            </svg>
+          </div>
+          <div>
+            <span class="font-heading font-extrabold text-xl tracking-tight text-slate-900 block leading-none">
+              Deccan<span class="text-med-blue">Care</span>
+            </span>
+            <span class="text-[11px] font-medium tracking-wider uppercase text-slate-500 block mt-1">
+              Health &amp; Diagnostics • Hyderabad
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center space-x-8">
+          <a href="#services" class="text-sm font-medium text-slate-600 hover:text-med-blue transition">Clinics</a>
+          <a href="#services" class="text-sm font-medium text-slate-600 hover:text-med-blue transition">Dental Care</a>
+          <a href="#packages" class="text-sm font-medium text-slate-600 hover:text-med-blue transition">Diagnostics</a>
+          <a href="#specialists" class="text-sm font-medium text-slate-600 hover:text-med-blue transition">Specialists</a>
+          <a href="#quick-book" class="text-sm font-medium text-slate-600 hover:text-med-blue transition">Quick Book</a>
+        </nav>
+
+        <!-- Right Action Buttons -->
+        <div class="hidden sm:flex items-center gap-3">
+          <button
+            onclick="openBookingModal({ category: 'Diagnostic Lab / Home Collection' })"
+            class="px-4 py-2.5 rounded-xl text-sm font-semibold text-med-blue bg-med-blue-soft hover:bg-blue-100 transition inline-flex items-center gap-2"
+          >
+            <i data-lucide="test-tube-2" class="w-4 h-4"></i>
+            Home Sample
+          </button>
+          <button
+            onclick="openBookingModal({})"
+            class="btn-teal px-5 py-2.5 rounded-xl text-sm font-semibold inline-flex items-center gap-2 shadow-sm"
+          >
+            <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+            Book Appointment
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobile-menu-btn"
+          aria-label="Toggle Menu"
+          class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-blue-50 transition"
+        >
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-blue-100 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+      <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-blue-50 hover:text-med-blue">Multi-Specialty Clinics</a>
+      <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-blue-50 hover:text-med-blue">Advanced Dental Care</a>
+      <a href="#packages" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-blue-50 hover:text-med-blue">Diagnostics &amp; Packages</a>
+      <a href="#specialists" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-blue-50 hover:text-med-blue">Hyderabad Specialists</a>
+      <a href="#quick-book" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-blue-50 hover:text-med-blue">Quick Book</a>
+      <div class="pt-3 grid grid-cols-1 gap-2.5">
+        <button
+          onclick="openBookingModal({})"
+          class="btn-teal w-full py-3.5 rounded-xl text-sm font-semibold flex items-center justify-center gap-2"
+        >
+          <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+          Book Appointment Now
+        </button>
+        <a
+          href="tel:+914023456789"
+          class="btn-blue w-full py-3 rounded-xl text-sm font-semibold flex items-center justify-center gap-2"
+        >
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          Call +91 40 2345 6789
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO SECTION -->
+  <section class="relative pt-10 pb-16 lg:pt-16 lg:pb-24 overflow-hidden">
+    <!-- Decorative subtle radial glow -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-200/40 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 -left-24 w-80 h-80 bg-teal-100/50 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Content Column -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Trust Pill -->
+          <div class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-soft-card border border-blue-100">
+            <span class="w-2.5 h-2.5 rounded-full bg-care-teal animate-pulse"></span>
+            <span class="text-xs sm:text-sm font-semibold text-med-blue">
+              NABL Accredited Labs • 6 Hyderabad Centers
+            </span>
+          </div>
+
+          <!-- Main Headline -->
+          <h1 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-[46px] text-slate-900 leading-[1.16] tracking-tight">
+            Comprehensive <span class="text-med-blue">Clinics, Dental &amp; Diagnostics</span> Across Hyderabad
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+            Trusted outpatient consultations, painless modern dentistry, and accurate NABL-certified pathology &amp; imaging services right in your neighborhood — with free 60-minute home sample collection across Greater Hyderabad.
+          </p>
+
+          <!-- Interactive Quick Search Bar Card -->
+          <div class="bg-white p-3 sm:p-4 rounded-2xl shadow-soft-card border border-blue-100/80">
+            <form id="hero-search-form" class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+              <!-- Specialty / Doctor / Test Input -->
+              <div class="sm:col-span-5 relative flex items-center">
+                <i data-lucide="search" class="w-4 h-4 text-med-blue absolute left-3.5 pointer-events-none"></i>
+                <input
+                  type="text"
+                  id="hero-search-input"
+                  placeholder="Doctor, Dental, Blood Test..."
+                  class="w-full pl-10 pr-3 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-med-blue focus:bg-white transition"
+                />
+              </div>
+
+              <!-- Hyderabad Locality Dropdown -->
+              <div class="sm:col-span-4 relative flex items-center">
+                <i data-lucide="map-pin" class="w-4 h-4 text-care-teal absolute left-3.5 pointer-events-none"></i>
+                <select
+                  id="hero-location-select"
+                  class="w-full pl-10 pr-8 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-med-blue focus:bg-white transition appearance-none cursor-pointer"
+                >
+                  <option value="All Branches">All Hyderabad Areas</option>
+                  <option value="Banjara Hills">Banjara Hills</option>
+                  <option value="Jubilee Hills">Jubilee Hills</option>
+                  <option value="Gachibowli">Gachibowli</option>
+                  <option value="Kondapur">Kondapur</option>
+                  <option value="Kukatpally">Kukatpally</option>
+                  <option value="Secunderabad">Secunderabad</option>
+                </select>
+                <i data-lucide="chevron-down" class="w-4 h-4 text-slate-400 absolute right-3 pointer-events-none"></i>
+              </div>
+
+              <!-- Search / Book CTA -->
+              <div class="sm:col-span-3">
+                <button
+                  type="submit"
+                  class="btn-blue w-full h-full py-3 px-4 rounded-xl text-sm font-semibold inline-flex items-center justify-center gap-1.5"
+                >
+                  <span>Find Care</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Primary & Secondary Hero Buttons -->
+          <div class="flex flex-wrap items-center gap-4 pt-1">
+            <button
+              onclick="openBookingModal({})"
+              class="btn-teal px-7 py-3.5 rounded-xl text-base font-semibold inline-flex items-center gap-2.5 shadow-teal-glow"
+            >
+              <i data-lucide="calendar-check" class="w-5 h-5"></i>
+              Book Appointment
+            </button>
+            <a
+              href="#packages"
+              class="btn-blue px-6 py-3.5 rounded-xl text-base font-semibold inline-flex items-center gap-2"
+            >
+              <i data-lucide="activity" class="w-5 h-5"></i>
+              Explore Health Packages
+            </a>
+          </div>
+
+          <!-- Quick Trust Metrics -->
+          <div class="grid grid-cols-3 gap-4 pt-3 border-t border-blue-200/60 max-w-lg">
+            <div>
+              <p class="font-heading font-extrabold text-xl sm:text-2xl text-med-blue">45+</p>
+              <p class="text-xs text-slate-600">Specialist Doctors</p>
+            </div>
+            <div>
+              <p class="font-heading font-extrabold text-xl sm:text-2xl text-med-blue">2.5L+</p>
+              <p class="text-xs text-slate-600">Hyderabad Patients</p>
+            </div>
+            <div>
+              <p class="font-heading font-extrabold text-xl sm:text-2xl text-care-teal">4 Hrs</p>
+              <p class="text-xs text-slate-600">Digital Lab Reports</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Column -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Main Doctor Portrait Card -->
+            <div class="bg-white p-3 rounded-[24px] shadow-soft-card border border-blue-100">
+              <div class="relative rounded-[18px] overflow-hidden bg-gradient-to-b from-blue-100 to-blue-50 aspect-[4/4.4]">
+                <img
+                  src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=900&q=80"
+                  alt="Senior Physician at DeccanCare Health & Diagnostics Hyderabad"
+                  onerror="this.onerror=null;this.src='https://placehold.co/600x660/E6F0FA/0066CC?text=DeccanCare+Hyderabad+Specialists';"
+                  class="w-full h-full object-cover object-top"
+                />
+                <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-slate-900/50 to-transparent"></div>
+                <div class="absolute bottom-4 left-4 right-4 text-white flex items-center justify-between">
+                  <div>
+                    <p class="font-heading font-bold text-sm">Modern Outpatient &amp; Dental Suites</p>
+                    <p class="text-xs text-blue-100">Zero-wait digital check-in across all branches</p>
+                  </div>
+                  <span class="bg-care-teal text-white text-[11px] font-bold px-2.5 py-1 rounded-lg">
+                    Open Today
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Card 1: Google Rating -->
+            <div class="hidden sm:flex items-center gap-3 bg-white px-4 py-3.5 rounded-2xl shadow-soft-hover border border-blue-100 absolute -top-5 -left-6">
+              <div class="w-11 h-11 rounded-xl bg-amber-50 flex items-center justify-center text-amber-500">
+                <i data-lucide="star" class="w-6 h-6 fill-amber-400"></i>
+              </div>
+              <div>
+                <p class="font-heading font-extrabold text-sm text-slate-900">4.9★ Google Rating</p>
+                <p class="text-xs text-slate-500">12,400+ Verified Reviews</p>
+              </div>
+            </div>
+
+            <!-- Floating Card 2: Home Sample Pickup -->
+            <div class="flex items-center gap-3 bg-white px-4 py-3.5 rounded-2xl shadow-soft-hover border border-teal-100 absolute -bottom-5 right-3 sm:-right-5">
+              <div class="w-11 h-11 rounded-xl bg-teal-50 flex items-center justify-center text-care-teal">
+                <i data-lucide="bike" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <p class="font-heading font-extrabold text-sm text-slate-900">60-Min Home Pickup</p>
+                <p class="text-xs text-slate-500">Free Sample Collection in Hyd</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CORE SERVICES GRID (3 WHITE ROUNDED CARDS) -->
+  <section id="services" class="py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-med-blue bg-white px-3.5 py-1.5 rounded-full shadow-sm border border-blue-100 mb-3">
+          Integrated Outpatient Care
+        </span>
+        <h2 class="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900">
+          Three Pillars of Everyday Healthcare
+        </h2>
+        <p class="mt-3 text-slate-600 text-sm sm:text-base">
+          Walk in or pre-book seamlessly across our multi-specialty clinics, modern dental studios, and NABL-certified diagnostic centers.
+        </p>
+      </div>
+
+      <!-- 3 Service Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <!-- Card 1: Multi-Specialty Clinics -->
+        <div class="clinical-card p-7 flex flex-col justify-between border border-blue-100/70">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-med-blue-soft text-med-blue flex items-center justify-center mb-6">
+              <i data-lucide="stethoscope" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-slate-900 mb-2.5">
+              Multi-Specialty Clinics
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Experienced senior consultants for comprehensive family healthcare, chronic disease management, and preventive checkups.
+            </p>
+            <ul class="space-y-2.5 text-sm text-slate-700 mb-7">
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>General Medicine &amp; Diabetology</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Pediatrics &amp; Child Vaccination</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Dermatology, Orthopedics &amp; Gynecology</span>
+              </li>
+            </ul>
+          </div>
+          <button
+            onclick="openBookingModal({ category: 'Outpatient Clinic', detail: 'General Medicine Consultation' })"
+            class="btn-blue w-full py-3.5 px-5 rounded-xl text-sm font-semibold inline-flex items-center justify-center gap-2"
+          >
+            <span>Explore Clinics</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- Card 2: Advanced Dental Care -->
+        <div class="clinical-card p-7 flex flex-col justify-between border border-blue-100/70">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-teal-50 text-care-teal flex items-center justify-center mb-6">
+              <!-- Clean Medical Tooth SVG -->
+              <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5.5c-1.5-2-4.5-2.5-6.5-.5-2 2-1.5 5.5-.5 8.5.8 2.5 1.5 6.5 3.2 6.5 1.3 0 1.8-3 3.8-3s2.5 3 3.8 3c1.7 0 2.4-4 3.2-6.5 1-3 1.5-6.5-.5-8.5-2-2-5-1.5-6.5.5Z"/>
+              </svg>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-slate-900 mb-2.5">
+              Advanced Dental Care
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              100% sterilized, painless dental treatments powered by digital intraoral scanners, low-radiation OPG X-rays, and rotary endodontics.
+            </p>
+            <ul class="space-y-2.5 text-sm text-slate-700 mb-7">
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Single-Sitting Painless Root Canals</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Swiss &amp; Korean Dental Implants</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Invisible Aligners &amp; Laser Whitening</span>
+              </li>
+            </ul>
+          </div>
+          <button
+            onclick="openBookingModal({ category: 'Dental Care', detail: 'Dental Consultation & Digital X-Ray' })"
+            class="btn-blue w-full py-3.5 px-5 rounded-xl text-sm font-semibold inline-flex items-center justify-center gap-2"
+          >
+            <span>Explore Dental</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- Card 3: NABL Diagnostics & Labs -->
+        <div class="clinical-card p-7 flex flex-col justify-between border border-blue-100/70">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-med-blue-soft text-med-blue flex items-center justify-center mb-6">
+              <i data-lucide="microscope" class="w-7 h-7"></i>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-slate-900 mb-2.5">
+              NABL Diagnostics &amp; Labs
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Fully automated pathology laboratories and high-precision radiology suites with same-day WhatsApp &amp; email report delivery.
+            </p>
+            <ul class="space-y-2.5 text-sm text-slate-700 mb-7">
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Full Body Preventive Health Checkups</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>3T MRI, Multi-Slice CT, 4D Ultrasound &amp; ECG</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Free Home Blood Sample Pickup in Hyderabad</span>
+              </li>
+            </ul>
+          </div>
+          <button
+            onclick="openBookingModal({ category: 'Diagnostic Lab / Home Collection', detail: 'Diagnostic Lab Test / Scan' })"
+            class="btn-blue w-full py-3.5 px-5 rounded-xl text-sm font-semibold inline-flex items-center justify-center gap-2"
+          >
+            <span>Explore Diagnostics</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. POPULAR HEALTH & DENTAL PACKAGES -->
+  <section id="packages" class="py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-care-teal bg-white px-3.5 py-1.5 rounded-full shadow-sm border border-teal-100 mb-3">
+            Transparent Hyderabad Pricing
+          </span>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900">
+            Popular Health &amp; Dental Packages
+          </h2>
+        </div>
+        <p class="text-sm text-slate-600 max-w-md">
+          Includes complimentary home sample collection across Hyderabad and free post-report doctor tele-consultation.
+        </p>
+      </div>
+
+      <!-- 3 Package Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+        <!-- Package 1: Hyderabad Basic Wellness Checkup -->
+        <div class="clinical-card p-7 flex flex-col justify-between border border-blue-100/80">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-xs font-bold uppercase tracking-wide text-med-blue bg-med-blue-soft px-3 py-1 rounded-lg">
+                45+ Parameters
+              </span>
+              <span class="text-xs font-medium text-slate-500">Reports in 6 Hrs</span>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-slate-900 mb-2">
+              Hyderabad Basic Wellness Checkup
+            </h3>
+            <p class="text-xs text-slate-500 mb-5">
+              Essential annual screening for adults &amp; working professionals.
+            </p>
+
+            <!-- Price -->
+            <div class="flex items-baseline gap-2.5 pb-5 mb-5 border-b border-slate-100">
+              <span class="font-heading font-extrabold text-3xl text-slate-900">₹999</span>
+              <span class="text-sm text-slate-400 line-through">₹2,200</span>
+              <span class="text-xs font-bold text-care-teal bg-teal-50 px-2 py-0.5 rounded-md">55% OFF</span>
+            </div>
+
+            <!-- Inclusions -->
+            <ul class="space-y-2.5 text-sm text-slate-700 mb-7">
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Complete Blood Count (CBC) &amp; ESR</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Lipid Profile (Cholesterol &amp; Triglycerides)</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Liver (LFT) &amp; Kidney Function (KFT)</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Thyroid Profile (T3, T4, TSH) &amp; Fasting Sugar</span>
+              </li>
+            </ul>
+          </div>
+
+          <button
+            onclick="openBookingModal({ category: 'Diagnostic Lab / Home Collection', detail: 'Hyderabad Basic Wellness Checkup (₹999)' })"
+            class="btn-teal w-full py-3.5 px-5 rounded-xl text-sm font-semibold inline-flex items-center justify-center gap-2"
+          >
+            <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+            Book Package
+          </button>
+        </div>
+
+        <!-- Package 2: Comprehensive Executive Health Profile (Featured) -->
+        <div class="clinical-card p-7 flex flex-col justify-between border-2 border-med-blue relative">
+          <div class="absolute -top-3.5 right-6 bg-med-blue text-white text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-sm">
+            Most Popular
+          </div>
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-xs font-bold uppercase tracking-wide text-med-blue bg-med-blue-soft px-3 py-1 rounded-lg">
+                85+ Parameters + Consult
+              </span>
+              <span class="text-xs font-medium text-slate-500">Same-Day Reports</span>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-slate-900 mb-2">
+              Comprehensive Executive Health Profile
+            </h3>
+            <p class="text-xs text-slate-500 mb-5">
+              Complete head-to-toe preventive assessment with vitamin &amp; cardiac markers.
+            </p>
+
+            <!-- Price -->
+            <div class="flex items-baseline gap-2.5 pb-5 mb-5 border-b border-slate-100">
+              <span class="font-heading font-extrabold text-3xl text-slate-900">₹2,499</span>
+              <span class="text-sm text-slate-400 line-through">₹5,500</span>
+              <span class="text-xs font-bold text-care-teal bg-teal-50 px-2 py-0.5 rounded-md">55% OFF</span>
+            </div>
+
+            <!-- Inclusions -->
+            <ul class="space-y-2.5 text-sm text-slate-700 mb-7">
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>All 45+ Basic Wellness Tests + HbA1c (3-Mo Sugar)</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Vitamin D Total &amp; Vitamin B12 Deficiency Screen</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Cardiac Risk Markers (hs-CRP) &amp; Resting ECG</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>In-Clinic / Video MD Physician Consultation</span>
+              </li>
+            </ul>
+          </div>
+
+          <button
+            onclick="openBookingModal({ category: 'Diagnostic Lab / Home Collection', detail: 'Comprehensive Executive Health Profile (₹2,499)' })"
+            class="btn-teal w-full py-3.5 px-5 rounded-xl text-sm font-semibold inline-flex items-center justify-center gap-2 shadow-teal-glow"
+          >
+            <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+            Book Package
+          </button>
+        </div>
+
+        <!-- Package 3: Complete Dental Smile Care Package -->
+        <div class="clinical-card p-7 flex flex-col justify-between border border-blue-100/80">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-xs font-bold uppercase tracking-wide text-care-teal bg-teal-50 px-3 py-1 rounded-lg">
+                Dental Hygiene &amp; Scan
+              </span>
+              <span class="text-xs font-medium text-slate-500">45-Min Session</span>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-slate-900 mb-2">
+              Complete Dental Smile Care Package
+            </h3>
+            <p class="text-xs text-slate-500 mb-5">
+              Preventive oral health checkup, plaque removal, and digital imaging.
+            </p>
+
+            <!-- Price -->
+            <div class="flex items-baseline gap-2.5 pb-5 mb-5 border-b border-slate-100">
+              <span class="font-heading font-extrabold text-3xl text-slate-900">₹799</span>
+              <span class="text-sm text-slate-400 line-through">₹1,800</span>
+              <span class="text-xs font-bold text-care-teal bg-teal-50 px-2 py-0.5 rounded-md">56% OFF</span>
+            </div>
+
+            <!-- Inclusions -->
+            <ul class="space-y-2.5 text-sm text-slate-700 mb-7">
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>MDS Dental Specialist Oral Examination</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Digital RVG X-Ray (Up to 2 Teeth)</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Full-Mouth Ultrasonic Scaling &amp; Stain Polishing</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-care-teal shrink-0"></i>
+                <span>Personalized Gum &amp; Enamel Care Plan</span>
+              </li>
+            </ul>
+          </div>
+
+          <button
+            onclick="openBookingModal({ category: 'Dental Care', detail: 'Complete Dental Smile Care Package (₹799)' })"
+            class="btn-teal w-full py-3.5 px-5 rounded-xl text-sm font-semibold inline-flex items-center justify-center gap-2"
+          >
+            <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+            Book Package
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FEATURED HYDERABAD SPECIALISTS -->
+  <section id="specialists" class="py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header + Locality Filter Tabs -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-med-blue bg-white px-3.5 py-1.5 rounded-full shadow-sm border border-blue-100 mb-3">
+            Experienced Medical Panel
+          </span>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-3xl lg:text-4xl text-slate-900">
+            Featured Hyderabad Specialists
+          </h2>
+        </div>
+
+        <!-- Blue Navigation Filter Tabs -->
+        <div id="branch-filter-tabs" class="flex flex-wrap gap-2">
+          <button data-branch="All Branches" class="branch-tab btn-blue px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold">
+            All Branches
+          </button>
+          <button data-branch="Banjara Hills" class="branch-tab bg-white text-med-blue hover:bg-blue-50 border border-blue-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">
+            Banjara Hills
+          </button>
+          <button data-branch="Gachibowli" class="branch-tab bg-white text-med-blue hover:bg-blue-50 border border-blue-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">
+            Gachibowli
+          </button>
+          <button data-branch="Kondapur" class="branch-tab bg-white text-med-blue hover:bg-blue-50 border border-blue-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">
+            Kondapur
+          </button>
+          <button data-branch="Secunderabad" class="branch-tab bg-white text-med-blue hover:bg-blue-50 border border-blue-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">
+            Secunderabad
+          </button>
+        </div>
+      </div>
+
+      <!-- 4 Specialist Cards Grid -->
+      <div id="doctors-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Doctor 1 -->
+        <div class="doctor-card clinical-card p-5 flex flex-col justify-between border border-blue-100/80" data-branch="Banjara Hills" data-keywords="ananya reddy general medicine physician fever diabetes">
+          <div>
+            <div class="relative rounded-xl overflow-hidden bg-blue-50 aspect-[4/3.6] mb-4">
+              <img
+                src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80"
+                alt="Dr. Ananya Reddy"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x360/E6F0FA/0066CC?text=Dr.+Ananya+Reddy';"
+                class="w-full h-full object-cover object-top"
+              />
+              <span class="absolute top-2.5 left-2.5 bg-white/95 backdrop-blur-sm text-med-blue text-[11px] font-bold px-2.5 py-1 rounded-lg shadow-sm">
+                14 Yrs Exp
+              </span>
+            </div>
+
+            <div class="flex items-center gap-1.5 text-xs font-medium text-care-teal mb-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+              <span>Banjara Hills</span>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-slate-900">Dr. Ananya Reddy</h3>
+            <p class="text-xs font-semibold text-med-blue mb-1">MD (General Medicine)</p>
+            <p class="text-xs text-slate-500 mb-4">Internal Medicine, Diabetology &amp; Preventive Care</p>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100">
+            <div class="flex items-center justify-between text-xs mb-3">
+              <span class="text-slate-500">Consultation Fee</span>
+              <span class="font-heading font-bold text-base text-slate-900">₹600</span>
+            </div>
+            <button
+              onclick="openBookingModal({ category: 'Outpatient Clinic', detail: 'Dr. Ananya Reddy - General Medicine (₹600)', branch: 'Banjara Hills' })"
+              class="btn-teal w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5"
+            >
+              <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+              Book Appointment
+            </button>
+          </div>
+        </div>
+
+        <!-- Doctor 2 -->
+        <div class="doctor-card clinical-card p-5 flex flex-col justify-between border border-blue-100/80" data-branch="Gachibowli" data-keywords="vikramaditya rao dental dentist root canal implants">
+          <div>
+            <div class="relative rounded-xl overflow-hidden bg-blue-50 aspect-[4/3.6] mb-4">
+              <img
+                src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80"
+                alt="Dr. Vikramaditya Rao"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x360/E6F0FA/0066CC?text=Dr.+Vikramaditya+Rao';"
+                class="w-full h-full object-cover object-top"
+              />
+              <span class="absolute top-2.5 left-2.5 bg-white/95 backdrop-blur-sm text-med-blue text-[11px] font-bold px-2.5 py-1 rounded-lg shadow-sm">
+                11 Yrs Exp
+              </span>
+            </div>
+
+            <div class="flex items-center gap-1.5 text-xs font-medium text-care-teal mb-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+              <span>Gachibowli</span>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-slate-900">Dr. Vikramaditya Rao</h3>
+            <p class="text-xs font-semibold text-med-blue mb-1">MDS (Endodontics &amp; Implants)</p>
+            <p class="text-xs text-slate-500 mb-4">Painless Root Canals, Dental Implants &amp; Smile Design</p>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100">
+            <div class="flex items-center justify-between text-xs mb-3">
+              <span class="text-slate-500">Consultation Fee</span>
+              <span class="font-heading font-bold text-base text-slate-900">₹500</span>
+            </div>
+            <button
+              onclick="openBookingModal({ category: 'Dental Care', detail: 'Dr. Vikramaditya Rao - Dental Specialist (₹500)', branch: 'Gachibowli' })"
+              class="btn-teal w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5"
+            >
+              <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+              Book Appointment
+            </button>
+          </div>
+        </div>
+
+        <!-- Doctor 3 -->
+        <div class="doctor-card clinical-card p-5 flex flex-col justify-between border border-blue-100/80" data-branch="Kondapur" data-keywords="ayesha siddiqui dermatology skin hair cosmetology jubilee hills kondapur">
+          <div>
+            <div class="relative rounded-xl overflow-hidden bg-blue-50 aspect-[4/3.6] mb-4">
+              <img
+                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80"
+                alt="Dr. Ayesha Siddiqui"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x360/E6F0FA/0066CC?text=Dr.+Ayesha+Siddiqui';"
+                class="w-full h-full object-cover object-top"
+              />
+              <span class="absolute top-2.5 left-2.5 bg-white/95 backdrop-blur-sm text-med-blue text-[11px] font-bold px-2.5 py-1 rounded-lg shadow-sm">
+                9 Yrs Exp
+              </span>
+            </div>
+
+            <div class="flex items-center gap-1.5 text-xs font-medium text-care-teal mb-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+              <span>Kondapur &amp; Jubilee Hills</span>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-slate-900">Dr. Ayesha Siddiqui</h3>
+            <p class="text-xs font-semibold text-med-blue mb-1">MD (Dermatology &amp; Lasers)</p>
+            <p class="text-xs text-slate-500 mb-4">Clinical Dermatology, Trichology &amp; Aesthetic Care</p>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100">
+            <div class="flex items-center justify-between text-xs mb-3">
+              <span class="text-slate-500">Consultation Fee</span>
+              <span class="font-heading font-bold text-base text-slate-900">₹700</span>
+            </div>
+            <button
+              onclick="openBookingModal({ category: 'Outpatient Clinic', detail: 'Dr. Ayesha Siddiqui - Dermatology (₹700)', branch: 'Kondapur' })"
+              class="btn-teal w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5"
+            >
+              <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+              Book Appointment
+            </button>
+          </div>
+        </div>
+
+        <!-- Doctor 4 -->
+        <div class="doctor-card clinical-card p-5 flex flex-col justify-between border border-blue-100/80" data-branch="Secunderabad" data-keywords="karthikeya sharma pathology diagnostics blood test lab secunderabad">
+          <div>
+            <div class="relative rounded-xl overflow-hidden bg-blue-50 aspect-[4/3.6] mb-4">
+              <img
+                src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80"
+                alt="Dr. Karthikeya Sharma"
+                onerror="this.onerror=null;this.src='https://placehold.co/400x360/E6F0FA/0066CC?text=Dr.+Karthikeya+Sharma';"
+                class="w-full h-full object-cover object-top"
+              />
+              <span class="absolute top-2.5 left-2.5 bg-white/95 backdrop-blur-sm text-med-blue text-[11px] font-bold px-2.5 py-1 rounded-lg shadow-sm">
+                16 Yrs Exp
+              </span>
+            </div>
+
+            <div class="flex items-center gap-1.5 text-xs font-medium text-care-teal mb-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+              <span>Secunderabad</span>
+            </div>
+            <h3 class="font-heading font-bold text-lg text-slate-900">Dr. Karthikeya Sharma</h3>
+            <p class="text-xs font-semibold text-med-blue mb-1">MD (Pathology &amp; Lab Medicine)</p>
+            <p class="text-xs text-slate-500 mb-4">Chief Diagnostics Head, Hematology &amp; Preventive Panels</p>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100">
+            <div class="flex items-center justify-between text-xs mb-3">
+              <span class="text-slate-500">Report Review</span>
+              <span class="font-heading font-bold text-base text-slate-900">₹500</span>
+            </div>
+            <button
+              onclick="openBookingModal({ category: 'Diagnostic Lab / Home Collection', detail: 'Dr. Karthikeya Sharma - Diagnostic Review (₹500)', branch: 'Secunderabad' })"
+              class="btn-teal w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5"
+            >
+              <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+              Book Appointment
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Empty Filter State Message -->
+      <div id="no-doctors-msg" class="hidden text-center bg-white rounded-2xl p-8 shadow-soft-card border border-blue-100 mt-4">
+        <p class="text-slate-700 font-medium mb-3">Showing all available specialists across Hyderabad centers.</p>
+        <button onclick="resetDoctorFilters()" class="btn-blue px-5 py-2.5 rounded-xl text-sm font-semibold">
+          Show All Hyderabad Specialists
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. INLINE QUICK APPOINTMENT & HOME SAMPLE SECTION -->
+  <section id="quick-book" class="py-12 lg:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-[24px] shadow-soft-card border border-blue-100 p-6 sm:p-10 lg:p-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <!-- Left Info -->
+          <div class="lg:col-span-5 space-y-5">
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-care-teal bg-teal-50 px-3.5 py-1.5 rounded-full">
+              Instant Slot Confirmation
+            </span>
+            <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900 leading-tight">
+              Schedule Your Clinic Visit or Home Sample Pickup
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Skip the waiting room. Reserve your preferred doctor slot or request a certified phlebotomist at your doorstep anywhere in Hyderabad.
+            </p>
+            <div class="space-y-3 pt-2">
+              <div class="flex items-center gap-3 text-sm text-slate-700">
+                <div class="w-9 h-9 rounded-xl bg-blue-50 text-med-blue flex items-center justify-center shrink-0">
+                  <i data-lucide="shield-check" class="w-5 h-5"></i>
+                </div>
+                <span>100% Hygienic Single-Use Vacutainers &amp; Kits</span>
+              </div>
+              <div class="flex items-center gap-3 text-sm text-slate-700">
+                <div class="w-9 h-9 rounded-xl bg-teal-50 text-care-teal flex items-center justify-center shrink-0">
+                  <i data-lucide="message-square" class="w-5 h-5"></i>
+                </div>
+                <span>Instant SMS &amp; WhatsApp Appointment Pass</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Quick Form -->
+          <div class="lg:col-span-7 bg-page-blue/60 p-6 sm:p-8 rounded-2xl border border-blue-100">
+            <form id="inline-booking-form" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Service Type</label>
+                <select name="category" class="w-full px-3.5 py-3 rounded-xl bg-white border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-med-blue">
+                  <option value="Outpatient Clinic">Outpatient Clinic Consultation</option>
+                  <option value="Dental Care">Dental Care &amp; Implants</option>
+                  <option value="Diagnostic Lab / Home Collection">Diagnostic Lab / Home Pickup</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Hyderabad Branch</label>
+                <select name="branch" class="w-full px-3.5 py-3 rounded-xl bg-white border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-med-blue">
+                  <option value="Banjara Hills">Banjara Hills (Road No. 12)</option>
+                  <option value="Jubilee Hills">Jubilee Hills (Road No. 36)</option>
+                  <option value="Gachibowli">Gachibowli (Financial District)</option>
+                  <option value="Kondapur">Kondapur (Botanical Garden Rd)</option>
+                  <option value="Kukatpally">Kukatpally (KPHB Phase 1)</option>
+                  <option value="Secunderabad">Secunderabad (SP Road)</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Preferred Date</label>
+                <input type="date" name="date" required class="booking-date-input w-full px-3.5 py-3 rounded-xl bg-white border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-med-blue" />
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Preferred Time Slot</label>
+                <select name="time" class="w-full px-3.5 py-3 rounded-xl bg-white border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-med-blue">
+                  <option value="08:00 AM - 10:00 AM (Morning)">08:00 AM – 10:00 AM (Fasting / Morning)</option>
+                  <option value="10:30 AM - 01:00 PM (Forenoon)">10:30 AM – 01:00 PM (Forenoon)</option>
+                  <option value="04:30 PM - 07:00 PM (Evening)">04:30 PM – 07:00 PM (Evening)</option>
+                  <option value="07:00 PM - 09:30 PM (Late Evening)">07:00 PM – 09:30 PM (Late Evening)</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Patient Full Name</label>
+                <input type="text" name="patientName" required placeholder="e.g., Srinivas Rao" class="w-full px-3.5 py-3 rounded-xl bg-white border border-slate-200 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-med-blue" />
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Mobile Number (+91)</label>
+                <input type="tel" name="phone" required pattern="[0-9+\s-]{10,15}" placeholder="+91 98490 12345" class="w-full px-3.5 py-3 rounded-xl bg-white border border-slate-200 text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-med-blue" />
+              </div>
+
+              <div class="sm:col-span-2 pt-2">
+                <button type="submit" class="btn-teal w-full py-3.5 px-6 rounded-xl text-sm sm:text-base font-semibold inline-flex items-center justify-center gap-2 shadow-teal-glow">
+                  <i data-lucide="check-circle" class="w-5 h-5"></i>
+                  Confirm Appointment / Home Pickup
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer id="locations" class="py-10 bg-white border-t border-blue-100 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Bottom Footer Links -->
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-lg bg-med-blue text-white flex items-center justify-center font-heading font-bold">
+            D
+          </div>
+          <span class="font-heading font-bold text-slate-800 text-sm">DeccanCare Health &amp; Diagnostics</span>
+          <span>• Banjara Hills, Jubilee Hills, Gachibowli, Kondapur, Kukatpally &amp; Secunderabad</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="#services" class="hover:text-med-blue transition">Clinics</a>
+          <a href="#services" class="hover:text-med-blue transition">Dental Care</a>
+          <a href="#packages" class="hover:text-med-blue transition">Diagnostics</a>
+          <a href="tel:+914023456789" class="font-semibold text-med-blue">Helpline: +91 40 2345 6789</a>
+        </div>
+
+        <p>© 2026 DeccanCare Health &amp; Diagnostics Pvt. Ltd., Hyderabad.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE BOOKING MODAL & INSTANT CONFIRMATION TICKET -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-sm">
+    <div class="bg-white w-full max-w-lg rounded-[20px] shadow-2xl border border-blue-100 overflow-hidden animate-[fadeIn_0.2s_ease-out]">
+      <!-- Modal Header -->
+      <div class="bg-page-blue px-6 py-4 border-b border-blue-100 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-med-blue text-white flex items-center justify-center">
+            <i data-lucide="calendar-check" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-heading font-bold text-lg text-slate-900 leading-tight">Book Appointment</h3>
+            <p class="text-xs text-slate-500">DeccanCare Health &amp; Diagnostics • Hyderabad</p>
+          </div>
+        </div>
+        <button onclick="closeBookingModal()" aria-label="Close Modal" class="p-2 rounded-xl text-slate-500 hover:bg-white hover:text-slate-800 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Modal Form State -->
+      <form id="modal-booking-form" class="p-6 space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Service Category</label>
+            <select id="modal-category" name="category" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-med-blue focus:bg-white">
+              <option value="Outpatient Clinic">Outpatient Clinic</option>
+              <option value="Dental Care">Dental Care</option>
+              <option value="Diagnostic Lab / Home Collection">Diagnostic Lab / Home Collection</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Hyderabad Branch</label>
+            <select id="modal-branch" name="branch" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-med-blue focus:bg-white">
+              <option value="Banjara Hills">Banjara Hills</option>
+              <option value="Jubilee Hills">Jubilee Hills</option>
+              <option value="Gachibowli">Gachibowli</option>
+              <option value="Kondapur">Kondapur</option>
+              <option value="Kukatpally">Kukatpally</option>
+              <option value="Secunderabad">Secunderabad</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Doctor, Specialty or Health Package</label>
+          <input
+            type="text"
+            id="modal-detail"
+            name="detail"
+            placeholder="e.g., General Medicine, Dental Checkup, Full Body Package"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-med-blue focus:bg-white"
+          />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Preferred Date</label>
+            <input
+              type="date"
+              id="modal-date"
+              name="date"
+              required
+              class="booking-date-input w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-med-blue focus:bg-white"
+            />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Preferred Time</label>
+            <select id="modal-time" name="time" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-med-blue focus:bg-white">
+              <option value="08:30 AM - 10:30 AM">08:30 AM – 10:30 AM</option>
+              <option value="11:00 AM - 01:30 PM">11:00 AM – 01:30 PM</option>
+              <option value="04:30 PM - 07:00 PM">04:30 PM – 07:00 PM</option>
+              <option value="07:00 PM - 09:00 PM">07:00 PM – 09:00 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Patient Name</label>
+            <input
+              type="text"
+              id="modal-patient-name"
+              name="patientName"
+              required
+              placeholder="Enter full name"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-med-blue focus:bg-white"
+            />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Mobile Number (+91)</label>
+            <input
+              type="tel"
+              id="modal-phone"
+              name="phone"
+              required
+              pattern="[0-9+\s-]{10,15}"
+              placeholder="+91 98490 XXXXX"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-800 focus:outline-none focus:border-med-blue focus:bg-white"
+            />
+          </div>
+        </div>
+
+        <div class="pt-2">
+          <button type="submit" class="btn-teal w-full py-3.5 rounded-xl text-sm font-semibold inline-flex items-center justify-center gap-2 shadow-teal-glow">
+            <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+            Confirm Booking
+          </button>
+        </div>
+      </form>
+
+      <!-- Modal Confirmation Ticket State (Hidden initially) -->
+      <div id="booking-confirmation" class="hidden p-6 sm:p-8 text-center space-y-5">
+        <div class="w-16 h-16 rounded-full bg-teal-50 text-care-teal flex items-center justify-center mx-auto">
+          <i data-lucide="check-circle-2" class="w-10 h-10"></i>
+        </div>
+
+        <div>
+          <span id="confirm-booking-id" class="inline-block text-xs font-bold uppercase tracking-wider text-med-blue bg-med-blue-soft px-3 py-1 rounded-full mb-2">
+            Booking ID: #HYD-8492
+          </span>
+          <h4 class="font-heading font-extrabold text-2xl text-slate-900">Appointment Confirmed!</h4>
+          <p class="text-sm text-slate-600 mt-1">
+            We have sent your digital pass via SMS &amp; WhatsApp.
+          </p>
+        </div>
+
+        <!-- Summary Box -->
+        <div class="bg-page-blue rounded-2xl p-4 text-left text-xs sm:text-sm space-y-2 border border-blue-100">
+          <div class="flex justify-between">
+            <span class="text-slate-500">Patient:</span>
+            <span id="confirm-name" class="font-semibold text-slate-900">—</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-slate-500">Service:</span>
+            <span id="confirm-service" class="font-semibold text-slate-900 text-right">—</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-slate-500">Hyderabad Center:</span>
+            <span id="confirm-branch" class="font-semibold text-med-blue">—</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-slate-500">Date &amp; Slot:</span>
+            <span id="confirm-datetime" class="font-semibold text-slate-900">—</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+          <button onclick="resetBookingModalForm()" class="btn-blue flex-1 py-3 rounded-xl text-sm font-semibold">
+            Book Another
+          </button>
+          <button onclick="closeBookingModal()" class="btn-teal flex-1 py-3 rounded-xl text-sm font-semibold">
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT INTERACTIVITY -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Set default date to tomorrow on all date inputs
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    const formattedTomorrow = tomorrow.toISOString().split('T')[0];
+    document.querySelectorAll('.booking-date-input').forEach(input => {
+      input.min = new Date().toISOString().split('T')[0];
+      input.value = formattedTomorrow;
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Hero Search Bar Filtering & Smooth Scroll
+    const heroSearchForm = document.getElementById('hero-search-form');
+    heroSearchForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const query = document.getElementById('hero-search-input').value.trim().toLowerCase();
+      const locationVal = document.getElementById('hero-location-select').value;
+
+      // Filter specialists section based on search
+      filterDoctors(locationVal, query);
+      document.getElementById('specialists').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Branch Filter Tabs for Featured Hyderabad Specialists
+    const branchTabs = document.querySelectorAll('.branch-tab');
+    const doctorCards = document.querySelectorAll('.doctor-card');
+    const noDoctorsMsg = document.getElementById('no-doctors-msg');
+
+    function filterDoctors(selectedBranch, searchQuery = '') {
+      // Update tab active styles
+      branchTabs.forEach(tab => {
+        const isMatch = tab.dataset.branch === selectedBranch;
+        if (isMatch) {
+          tab.className = 'branch-tab btn-blue px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold';
+        } else {
+          tab.className = 'branch-tab bg-white text-med-blue hover:bg-blue-50 border border-blue-200 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition';
+        }
+      });
+
+      let visibleCount = 0;
+      doctorCards.forEach(card => {
+        const cardBranch = card.dataset.branch;
+        const cardKeywords = card.dataset.keywords || '';
+        const branchMatches =
+          selectedBranch === 'All Branches' ||
+          cardBranch === selectedBranch ||
+          (selectedBranch === 'Jubilee Hills' && cardKeywords.includes('jubilee hills'));
+
+        const queryMatches =
+          !searchQuery ||
+          cardKeywords.includes(searchQuery) ||
+          card.textContent.toLowerCase().includes(searchQuery);
+
+        if (branchMatches && queryMatches) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      if (visibleCount === 0) {
+        noDoctorsMsg.classList.remove('hidden');
+      } else {
+        noDoctorsMsg.classList.add('hidden');
+      }
+    }
+
+    function resetDoctorFilters() {
+      document.getElementById('hero-search-input').value = '';
+      filterDoctors('All Branches', '');
+    }
+
+    branchTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        filterDoctors(tab.dataset.branch);
+      });
+    });
+
+    // Booking Modal Controls
+    const bookingModal = document.getElementById('booking-modal');
+    const modalForm = document.getElementById('modal-booking-form');
+    const confirmationBox = document.getElementById('booking-confirmation');
+
+    function openBookingModal({ category, detail, branch } = {}) {
+      mobileMenu.classList.add('hidden');
+      resetBookingModalForm();
+
+      if (category) {
+        document.getElementById('modal-category').value = category;
+      }
+      if (branch) {
+        document.getElementById('modal-branch').value = branch;
+      }
+      if (detail) {
+        document.getElementById('modal-detail').value = detail;
+      } else {
+        document.getElementById('modal-detail').value = '';
+      }
+
+      bookingModal.classList.remove('hidden');
+      bookingModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeBookingModal() {
+      bookingModal.classList.add('hidden');
+      bookingModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function resetBookingModalForm() {
+      modalForm.classList.remove('hidden');
+      confirmationBox.classList.add('hidden');
+    }
+
+    // Close modal when clicking backdrop
+    bookingModal.addEventListener('click', (e) => {
+      if (e.target === bookingModal) {
+        closeBookingModal();
+      }
+    });
+
+    // Close modal on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !bookingModal.classList.contains('hidden')) {
+        closeBookingModal();
+      }
+    });
+
+    // Helper to display Confirmation Ticket
+    function showConfirmationTicket({ patientName, category, detail, branch, date, time }) {
+      const randomNum = Math.floor(1000 + Math.random() * 9000);
+      document.getElementById('confirm-booking-id').textContent = `Booking ID: #HYD-${randomNum}`;
+      document.getElementById('confirm-name').textContent = patientName;
+      document.getElementById('confirm-service').textContent = detail ? `${category} (${detail})` : category;
+      document.getElementById('confirm-branch').textContent = `${branch}, Hyderabad`;
+      document.getElementById('confirm-datetime').textContent = `${date} • ${time}`;
+
+      modalForm.classList.add('hidden');
+      confirmationBox.classList.remove('hidden');
+
+      if (bookingModal.classList.contains('hidden')) {
+        bookingModal.classList.remove('hidden');
+        bookingModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    // Handle Modal Form Submission
+    modalForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const formData = new FormData(modalForm);
+      showConfirmationTicket({
+        patientName: formData.get('patientName'),
+        category: formData.get('category'),
+        detail: formData.get('detail'),
+        branch: formData.get('branch'),
+        date: formData.get('date'),
+        time: formData.get('time'),
+      });
+    });
+
+    // Handle Inline Quick Booking Form Submission
+    const inlineBookingForm = document.getElementById('inline-booking-form');
+    inlineBookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const formData = new FormData(inlineBookingForm);
+      showConfirmationTicket({
+        patientName: formData.get('patientName'),
+        category: formData.get('category'),
+        detail: 'Quick Slot Request',
+        branch: formData.get('branch'),
+        date: formData.get('date'),
+        time: formData.get('time'),
+      });
+      inlineBookingForm.reset();
+      document.querySelectorAll('.booking-date-input').forEach(input => {
+        input.value = formattedTomorrow;
+      });
+    });
+  </script>
+</body>
+</html>
